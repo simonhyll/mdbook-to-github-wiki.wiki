@@ -1,8 +1,7 @@
 <table>
 <tr>
-<td></td>
 <td width="9999" align="center"></td>
-<td><a href="wiki/something">▶</a></td>
+<td><a href="something">▶</a></td>
 </tr>
 </table>
 
